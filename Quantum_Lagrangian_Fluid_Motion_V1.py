@@ -58,9 +58,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101_loto_2992.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4740_k101_loto_plus_1748.csv"),
+    Path("/data/loto7_4740_k101.csv"),
+    Path("/data/loto7_4740_k101_loto_2992.csv"),
+    Path("/data/loto7_4740_k101_loto_plus_1748.csv"),
 )
 
 
@@ -3434,21 +3434,21 @@ BEZ PUTANJA| NLL 16.54850990
 DELTA NLL  | -0.00010624
 NEXT       | 08 09 10 11 16 17 18
 PROVERA    | Slobodni maksimum ima vise od 4 uzastopna broja.
-SLOBODNI   | 08 09 10 11 12 16 17
+SLOBODNI   | 08 x 10 y 12 z 17
 
 loto7_4740_k101_loto_2992.csv
 VALIDACIJA | NLL 16.54720071
 TEST       | NLL 16.55011403
 BEZ PUTANJA| NLL 16.54876388
 DELTA NLL  | -0.00135015
-NEXT       | 08 11 12 13 14 16 18
+NEXT       | 08 x 12 y 14 z 18
 
 loto7_4740_k101_loto_plus_1748.csv
 VALIDACIJA | NLL 16.54837365
 TEST       | NLL 16.54784300
 BEZ PUTANJA| NLL 16.54866787
 DELTA NLL  | +0.00082487
-NEXT       | 24 28 29 31 35 36 38
+NEXT       | 24 x 29 y 35 z 38
 
 ==================================================================
 """
